@@ -14,6 +14,7 @@
 * Fix WARDEN_DOCKER_SOCK error running `warden sign-certificate` ([#907](https://github.com/wardenenv/warden/issues/907) by @bap14)
 * Install Mutagen from the current `mutagen-io/mutagen` tap instead of the deprecated `havoc-io` one, and report an actionable message when the automated install fails ([#944](https://github.com/wardenenv/warden/issues/944) by @lbajsarowicz)
 * Allow DB service entrypoint script to determine the correct mysql/mariadb command ([#864](https://github.com/wardenenv/warden/issues/864) by @mattijv)
+* Fix empty base environment YAML files for local and wordpress environments ([#821](https://github.com/wardenenv/warden/issues/821) by @jayminrana)
 
 ## Version [0.16.0](https://github.com/wardenenv/warden/tree/0.16.0) (2026-02-12)
 
